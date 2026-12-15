@@ -629,7 +629,7 @@ footer .contact-mail { margin-top: 0.5rem; }
                     <ul class="bio-list">
                         <li>측량학, 지리정보시스템, 드론정보시스템</li>
                     </ul>
-                    <p style="margin-top: 15px;">✉️ <a href="mailto:bhang.1@kumoh.ac.kr" style="color: var(--primary-blue); font-weight: 600;">bhang.1@kumoh.ac.kr</a></p>
+                    <p style="margin-top: 15px;">✉️ <a href="#" class="mail-link" style="color: var(--primary-blue); font-weight: 600;">이메일 보내기</a></p>
                 </div>
             </div>
 
@@ -689,7 +689,7 @@ footer .contact-mail { margin-top: 0.5rem; }
                 <h3 style="color:white; margin-bottom:1rem;">지오인텔리전스연구실</h3>
                 <p>금오공과대학교 (KIT)</p>
                 <p>경상북도 구미시 대학로 61</p>
-                <p class="contact-mail">이메일: <a href="mailto:bhang.1@kumoh.ac.kr">bhang.1@kumoh.ac.kr</a></p>
+                <p class="contact-mail"><a href="#" class="mail-link">&#9993; 이메일 보내기</a></p>
                 <p style="margin-top: 2rem; font-size: 0.9rem; border-top: 1px solid #333; padding-top: 1rem;">
                     &copy; 2026 방건준. All Rights Reserved.
                 </p>
@@ -697,6 +697,14 @@ footer .contact-mail { margin-top: 0.5rem; }
         </footer>
     </section>
 
+<script>
+  document.querySelectorAll(".mail-link").forEach(function (a) {
+    a.addEventListener("click", function (e) {
+      e.preventDefault();
+      window.location.href = "mailto:" + atob("cmsuY2EuaG9tdWtAMS5nbmFoYg==").split("").reverse().join("");
+    });
+  });
+</script>
 </body>
 </html>
 
