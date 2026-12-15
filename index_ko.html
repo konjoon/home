@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>지오인텔리전스 연구실 | 금오공과대학교</title>
+    <title>공간정보연구실 | 금오공과대학교</title>
     <style>
         /* --- CSS VARIABLES & RESET --- */
         :root {
@@ -430,6 +430,17 @@
             background: rgba(255,255,255,0.15);
             transform: translateY(-1px);
         }
+    
+.pub-list { text-align: left; margin-top: 1rem; }
+.pub-list ul { list-style: disc; padding-left: 1.2rem; margin-top: 0.4rem; }
+.pub-list li { margin-bottom: 0.3rem; }
+.ongoing-box { margin-top: 40px; background: var(--bg-light); border-left: 4px solid var(--accent-orange); border-radius: 8px; padding: 2rem; }
+.ongoing-box h3 { color: var(--primary-blue); margin-bottom: 1rem; }
+.ongoing-box ul { list-style: disc; padding-left: 1.2rem; }
+.bio-sub { margin-top: 15px; color: var(--primary-blue); font-size: 1.05rem; }
+.bio-list { margin-top: 6px; color: #555; list-style: disc; padding-left: 1.2rem; }
+.bio-profile-wrapper .bio-text ul li { margin-bottom: 4px; }
+footer .contact-mail { margin-top: 0.5rem; }
     </style>
 </head>
 <body>
@@ -451,10 +462,10 @@
 
     <section id="home" class="hero">
         <div class="container">
-            <h1>지오인텔리전스 연구실</h1>
+            <h1>공간정보연구실</h1>
             <p>원격탐사·GIS·인공지능을 통해 지구 관측과 공간정보 분석의 미래를 개척합니다.</p>
             <div class="hero-supervisor">
-                지도교수: 방건준 교수<br>
+                연구책임자: 방건준 교수<br>
                 건축·토목·환경공학부<br>
                 국립금오공과대학교
             </div>
@@ -506,11 +517,11 @@
                         지표면 온도(LST)와 식생지수(NDVI)의 관계를 규명하고, 산업단지의 인공지표(예: 공장 지붕의 녹색 도장)가 식생으로 오분류되는 “이상 변동”을 밝혔습니다. 
                         또한 위성 기반 수체 마스크를 활용해 호수 분포의 스케일 특성을 프랙탈/파워법칙으로 분석했습니다.
                     </p>
-                    <br><p align="left"><strong>주요 논문</strong><br>
-                        <li align="left">항공초분광 영상 기반 한국 연안 갯녹음의 장기 변화 분석 (2024)</li>
-                        <li align="left">비식생 도시 산업지역의 NDVI 이상 변동 분석 (2014)</li>
-                        <li align="left">서울 열섬현상에서 지표 환경에 따른 온도 변화 분석 (2009)</li>
-                    </p>
+                    <div class="pub-list"><strong>주요 논문</strong><ul>
+                        <li>항공초분광 영상 기반 한국 연안 갯녹음의 장기 변화 분석 (2024)</li>
+                        <li>비식생 도시 산업지역의 NDVI 이상 변동 분석 (2014)</li>
+                        <li>서울 열섬현상에서 지표 환경에 따른 온도 변화 분석 (2009)</li>
+</ul></div>
                 </div>
 
                 <div class="research-item">
@@ -520,10 +531,10 @@
                         지상 라이다(LiDAR) 점군과 고해상도 사진측량을 융합하여 한옥 등 전통 건축물을 3차원 디지털로 복원하는 방법론을 구축했습니다. 
                         또한 VNIR 초분광 센서 및 분광기를 활용해 콘크리트 구조물의 분광 특성을 분석하고, RGB로는 보이지 않는 노후·탄산화·미세 균열을 비파괴적으로 탐지하는 기술을 발전시켰습니다.
                     </p>
-                    <br><p align="left"><strong>주요 논문</strong><br>
-                        <li align="left">고정익 UAV 기반 3D 텍스처 모델 생성을 위한 촬영경로 정확도 분석 (2025)</li>
-                        <li align="left">전통 건축물 내·외부 3D 텍스처 모델링 (2017)</li>
-                    </p>
+                    <div class="pub-list"><strong>주요 논문</strong><ul>
+                        <li>고정익 UAV 기반 3D 텍스처 모델 생성을 위한 촬영경로 정확도 분석 (2025)</li>
+                        <li>전통 건축물 내·외부 3D 텍스처 모델링 (2017)</li>
+</ul></div>
                 </div>
 
                 <div class="research-item">
@@ -531,26 +542,26 @@
                     <h4>환경·재난 모니터링</h4>
                     <p>
                         급경사지 붕괴 및 산사태 위험을 모니터링하기 위해 GNSS·경사계·토양수분 센서를 통합한 IoT 기반 “스마트폴” 계측 시스템을 개발했습니다. 
-                        또한 WRF(기상 예측 모델)를 활용해 기후 데이터를 고해상도로 다운스케일링하여, 기후 변화와 극한 기상에 취약한 장기산양 등 멸종위기종 서식지 분석을 수행했습니다.
+                        또한 WRF(기상 예측 모델)를 활용해 기후 데이터를 고해상도로 다운스케일링하여, 기후 변화와 극한 기상에 취약한 산양 등 멸종위기종 서식지 분석을 수행했습니다.
                     </p>
-                    <br><p align="left"><strong>주요 논문</strong><br>
-                        <li align="left">극한강우 조건을 고려한 산사태 위험도 분석 (2021)</li>
-                        <li align="left">토석류 수치모델 기반 피해 유동모의 및 시설물 취약도 분석 (2021)</li>
-                        <li align="left">기상예측모델을 이용한 장기산양 서식지 분석 (2019)</li>
-                    </p>
+                    <div class="pub-list"><strong>주요 논문</strong><ul>
+                        <li>극한강우 조건을 고려한 산사태 위험도 분석 (2021)</li>
+                        <li>토석류 수치모델 기반 피해 유동모의 및 시설물 취약도 분석 (2021)</li>
+                        <li>기상예측모델을 이용한 멸종위기종 산양 서식지 분석 (2019)</li>
+</ul></div>
                 </div>
 
                 <div class="research-item">
                     <span class="research-icon">📉</span>
                     <h4>불확실성·오차 모델링</h4>
                     <p>
-                        전 지구 수치표고모델(DEM)의 정확도와 오차를 정량화하는 연구를 수행합니다. 
-                        ICESat GLAS 레이저 고도자료를 기준값으로 삼아 SRTM DEM의 수직 정확도를 검증했고, 저기복 지형에서 C-band 레이더 DEM이 수문모델링(하천망 추출, 유역 경계 등)에 갖는 한계를 규명하여 보정에 필요한 근거를 제시했습니다.
+                        전 지구 수치표고모델(DEM)과 토지피복분류 등 공간정보의 오차와 보고 정확도를 정량화하는 연구를 수행합니다. 
+                        ICESat GLAS 레이저 고도자료를 기준값으로 삼아 SRTM DEM의 수직 정확도를 검증했고, 저기복 지형에서 C-band 레이더 DEM이 수문모델링(하천망 추출, 유역 경계 등)에 갖는 한계를 규명하여 보정에 필요한 근거를 제시했습니다. 또한 참조자료 관심영역(ROI, Region of Interest) 설정 방식이 토지피복분류의 보고 정확도를 어떻게 바꾸는지 분석합니다.
                     </p>
-                    <br><p align="left"><strong>주요 논문</strong><br>
-                        <li align="left">ROI 설정에 따른 Landsat 기반 토지피복 분류 정확도 변화 분석 (2025)</li>
-                        <li align="left">ICESat 및 Landsat-7 기반 C-band SRTM DEM 수직오차 검증 (2007)</li>
-                    </p>
+                    <div class="pub-list"><strong>주요 논문</strong><ul>
+                        <li>ROI 설정에 따른 Landsat 기반 토지피복 분류 정확도 변화 분석 (2025)</li>
+                        <li>ICESat 및 Landsat-7 기반 C-band SRTM DEM 수직오차 검증 (2007)</li>
+</ul></div>
                 </div>
 
                 <div class="research-item">
@@ -560,19 +571,30 @@
                         전통적인 통계 기법을 넘어, 다층 퍼셉트론(MLP)과 마코프 체인 분석(MCA)을 결합한 토지피복 변화 예측 모델을 구축했습니다. 
                         과거 Landsat 자료로 학습하여 서울권 도시 확산 패턴을 예측하고, 장기 시나리오 기반의 도시계획 및 환경영향평가에 활용 가능한 GeoAI 방법을 제시했습니다.
                     </p>
-                    <br><p align="left"><strong>주요 논문</strong><br>
-                        <li align="left">MLP 및 마코프 체인 분석을 이용한 도시 토지피복 변화 예측 (2018)</li>
-			<li align="left">ROI 설정에 따른 Landsat 영상 기반 토지피복분류 정확도 변화 분석</li>
-                    </p>
+                    <div class="pub-list"><strong>주요 논문</strong><ul>
+                        <li>MLP 및 마코프 체인 분석을 이용한 도시 토지피복 변화 예측 (2018)</li>
+</ul></div>
                 </div>
                 
                 <div class="research-item" style="border-top: 4px solid var(--accent-orange);">
                     <span class="research-icon">🛡️</span>
                     <h4>지오인텔리전스 & 사이버 보안</h4>
                     <p>
-                        공간정보는 디지털트윈, 국방, 국가보안에 직결되어 공간정보의 사실적 표현 수준이 국가/사회/개인 안보를 위협하고 인명과 재산을 위협합니다. 영상의 이상 탐지 및 공간정보의 신뢰성 향상 연구를 수행을 통해 UAV 및 위성으로 수집되는 공간 데이터의 위·변조 방지와 무결성 확보를 통해, 핵심 인프라 모니터링에서 신뢰할 수 있는 데이터 체계를 구축합니다. 
+                        공간정보는 디지털트윈, 국방, 국가안보와 직결됩니다. 공간정보의 사실적 표현 수준에 따라 국가·사회·개인의 안보와 인명·재산이 위협받을 수 있습니다. 영상 이상 탐지와 공간정보 신뢰성 향상 연구를 수행하여, UAV와 위성으로 수집한 공간 데이터의 위·변조를 방지하고 무결성을 확보합니다. 이를 바탕으로 핵심 인프라 모니터링에 활용할 수 있는 신뢰 기반 데이터 체계를 구축합니다. 
                     </p>
                 </div>
+            </div>
+            <div class="ongoing-box">
+                <h3>진행 중인 연구</h3>
+                <ul>
+                    <li>전 지구 10 m 토지피복지도와 국내 토지피복지도의 정확도·일치도 평가</li>
+                    <li>참조자료(ROI) 설정 규약에 따른 토지피복분류 보고 정확도의 민감도 분석</li>
+                    <li>동결(frozen) 지리공간 기반모델(GFM, Geospatial Foundation Model)을 이용한 지표면온도(LST) 예측</li>
+                    <li>공간 블록 등각예측(conformal prediction)을 이용한 원격탐사 분류의 불확실성 정량화</li>
+                    <li>한국 연안 갯녹음과 해양환경의 관계 분석</li>
+                    <li>드론 영상의 신뢰성 검증: 현실정합성과 맥락정합성</li>
+                </ul>
+            </div>
         </div>
     </section>
 
@@ -582,7 +604,7 @@
             
             <div class="bio-profile-wrapper">
                 <div class="bio-img-container">
-                   <img src="https://scholarworks.bwise.kr/kumoh/researcher-image?researcherId=35" alt="방건준 교수" class="bio-img">
+                   <img src="images/bhang.jpg" alt="방건준 교수" class="bio-img" onerror="this.onerror=null;this.src=&quot;data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 400'><rect width='300' height='400' fill='%23dde3ea'/><text x='150' y='215' font-size='64' text-anchor='middle' fill='%23003366' font-family='Arial'>KJB</text></svg>&quot;;">
                 </div>
                 <div class="bio-text">
                     <h3 class="bio-name">방건준 교수 (Ph.D.)</h3>
@@ -597,6 +619,18 @@
                         <li>🎓 <strong>M.S.</strong> Civil & Environmental Engineering / Geodetic Sciences, The Ohio State University (2003)</li>
                         <li>🎓 <strong>B.S.</strong> Civil & Environmental Engineering, Kookmin University (1998)</li>
                     </ul>
+                    <h4 class="bio-sub">학회 및 대외 활동</h4>
+                    <ul class="bio-list">
+                        <li>한국지리정보학회 부회장 (2024 - 현재)</li>
+                        <li>한국지리정보학회 총무이사 역임</li>
+                        <li>한국측량학회 평생회원</li>
+                        <li>금오공과대학교 AX융합학과 설립 참여</li>
+                    </ul>
+                    <h4 class="bio-sub">담당 교과목</h4>
+                    <ul class="bio-list">
+                        <li>측량학, 지리정보시스템, 드론정보시스템</li>
+                    </ul>
+                    <p style="margin-top: 15px;">✉️ <a href="mailto:bhang.1@kumoh.ac.kr" style="color: var(--primary-blue); font-weight: 600;">bhang.1@kumoh.ac.kr</a></p>
                 </div>
             </div>
 
@@ -615,7 +649,7 @@
                     <div class="timeline-content">
                         <span class="timeline-date">2019 - 2024</span>
                         <h3>GeoAI 융합 연구의 확장</h3>
-                        <p>MLP·MCA 기반의 도시 예측 모델을 구축하고, 장기산양 서식지 분석 등 생태 디지털 트윈 연구로 확장했습니다.</p>
+                        <p>MLP·MCA 기반의 도시 예측 모델을 구축하고, 산양 서식지 분석 등 생태 디지털 트윈 연구로 확장했습니다.</p>
                         <img src="https://images.unsplash.com/photo-1527474305487-b87b222841cc?auto=format&fit=crop&w=500&q=60" class="timeline-img" alt="GeoAI 융합">
                     </div>
                 </div>
@@ -628,10 +662,7 @@
                       원격탐사와 GIS 기반으로 지표 변화와 재난 위험을 분석하는 연구를 수행하며,
                       이후 재난 모니터링 및 의사결정 지원 연구의 기반을 확립했습니다.
                     </p>
-                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Earth_Western_Hemisphere.jpg/640px-Earth_Western_Hemisphere.jpg"
-                         class="timeline-img"
-                         alt="지구 관측"
-                         onerror="this.src='https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/OSIRIS_Mars_true_color.jpg/640px-OSIRIS_Mars_true_color.jpg';">
+                    <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=500&q=60" class="timeline-img" alt="지구 관측" onerror="this.style.display='none';">
                   </div>
                 </div>
 
@@ -639,11 +670,11 @@
                     <div class="timeline-content">
                         <span class="timeline-date">2011</span>
                         <h3>금오공과대학교 부임</h3>
-                        <p>교수로 임용되어 공간정보 연구를 시작했으며, 산업환경 모니터링과 도시 열섬현상(UHI) 분석을 중심으로 연구를 수행했습니다.</p>
+                        <p>2011년 3월 조교수로 임용되었으며, 2015년 4월 부교수, 2020년 4월 교수로 승진했습니다. 구미에서 공간정보연구실을 열고 산업환경 모니터링과 도시 열섬현상(UHI) 분석을 중심으로 연구를 수행했습니다.</p>
                         <img src="https://www.kumoh.ac.kr/_res/ko/img/sub01/img_symbol01.jpg"
                              class="timeline-img"
                              alt="금오공과대학교 정문"
-                             onerror="this.src='https://via.placeholder.com/800x450?text=Kumoh+Main+Gate';">
+                             onerror="this.style.display='none';">
                     </div>
                 </div>
 
@@ -653,12 +684,31 @@
 
 
 
+    <section id="careers" class="section-padding">
+        <div class="container">
+            <h2 class="section-title">구성원 모집</h2>
+            <div class="recruit-wrapper">
+                <div class="recruit-box highlight">
+                    <span class="badge">모집 중</span>
+                    <h3 class="job-title">대학원생 (석사 / 박사 / 석·박사통합과정)</h3>
+                    <span class="job-meta">국립금오공과대학교 공간정보연구실</span>
+                    <ul class="job-details-list">
+                        <li>연구 주제: 원격탐사, GIS, GeoAI, 드론 사진측량, 공간정보 신뢰성</li>
+                        <li>학부 연구생도 함께 모집합니다</li>
+                        <li>지원 방법: 이력서와 관심 연구 분야를 적어 <a href="mailto:bhang.1@kumoh.ac.kr" style="color: var(--primary-blue); font-weight: 600;">bhang.1@kumoh.ac.kr</a>로 보내 주십시오</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <section id="contact">
         <footer>
             <div class="container">
-                <h3 style="color:white; margin-bottom:1rem;">지오인텔리전스 연구실</h3>
+                <h3 style="color:white; margin-bottom:1rem;">공간정보연구실</h3>
                 <p>금오공과대학교 (KIT)</p>
                 <p>경상북도 구미시 대학로 61</p>
+                <p class="contact-mail">이메일: <a href="mailto:bhang.1@kumoh.ac.kr">bhang.1@kumoh.ac.kr</a></p>
                 <p style="margin-top: 2rem; font-size: 0.9rem; border-top: 1px solid #333; padding-top: 1rem;">
                     &copy; 2026 방건준. All Rights Reserved.
                 </p>
