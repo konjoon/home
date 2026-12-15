@@ -432,6 +432,17 @@
     background: rgba(255,255,255,0.15);
     transform: translateY(-1px);
 }
+    
+.pub-list { text-align: left; margin-top: 1rem; }
+.pub-list ul { list-style: disc; padding-left: 1.2rem; margin-top: 0.4rem; }
+.pub-list li { margin-bottom: 0.3rem; }
+.ongoing-box { margin-top: 40px; background: var(--bg-light); border-left: 4px solid var(--accent-orange); border-radius: 8px; padding: 2rem; }
+.ongoing-box h3 { color: var(--primary-blue); margin-bottom: 1rem; }
+.ongoing-box ul { list-style: disc; padding-left: 1.2rem; }
+.bio-sub { margin-top: 15px; color: var(--primary-blue); font-size: 1.05rem; }
+.bio-list { margin-top: 6px; color: #555; list-style: disc; padding-left: 1.2rem; }
+.bio-profile-wrapper .bio-text ul li { margin-bottom: 4px; }
+footer .contact-mail { margin-top: 0.5rem; }
     </style>
 </head>
 <body>
@@ -457,7 +468,7 @@
             <p>Pioneering the Future of Earth Observation through Remote Sensing, GIS, and Artificial Intelligence.</p>
             <div class="hero-supervisor">
                 Led by Prof. Kon Joon Bhang<br>
-                Department of Architecture, Civil, and Environmental Engineering<br>
+                Department of Architectural, Civil, and Environmental Engineering<br>
                 Kumoh National Institute of Technology
             </div>
         </div>
@@ -497,52 +508,51 @@ By developing cyber-physical security frameworks, we help ensure geospatial inte
                     <span class="research-icon">🛰️</span>
                     <h4>Satellite Image Analysis</h4>
                     <p>Our lab utilized spectral & thermal IR imagery to investigate the Urban Heat Island (UHI) effect in metropolitan areas like Seoul and Gumi. Our research identified the correlation between Land Surface Temperature (LST) and vegetation indices (NDVI), specifically revealing "anomalous variations" where artificial green structures (e.g., green paint on factory roofs) in industrial complexes were misclassified as vegetation. We also applied fractal geometry (power law) to analyze the scaling effects of lake distributions using satellite-derived water masks.</p>
-			<br><p align="left"><strong>Key Publications</strong><br>
-<li align="left">Long-term Analysis of Marine Bed Whitening in Korea Based on Airborne Hyperspectral Imagery (2024)</li>
-<li align="left">Anomalous Variations of NDVI for a Non-Vegetated Urban Industrial Area of Gumi (2014)<br>
-<li align="left">Evaluation of the Surface Temperature Variation with Surface Settings on the Urban Heat Island in Seoul, Korea (2009)
-</p>
+			<div class="pub-list"><strong>Key Publications</strong><ul>
+<li>Long-term Analysis of Marine Bed Whitening in Korea Based on Airborne Hyperspectral Imagery (2024)</li>
+<li>Anomalous Variations of NDVI for a Non-Vegetated Urban Industrial Area of Gumi (2014)</li>
+<li>Evaluation of the Surface Temperature Variation with Surface Settings on the Urban Heat Island in Seoul, Korea (2009)</li>
+</ul></div>
                 </div>
 
                 <div class="research-item">
                     <span class="research-icon">🚁</span>
                     <h4>Drone Remote Sensing</h4>
                     <p>Our work established a methodology for the 3D digital restoration of Korean traditional architecture (Hanok) by fusing terrestrial laser scanning (LiDAR) point clouds with high-resolution photogrammetry. Furthermore, we pioneered the use of hyperspectral sensors (VNIR cameras) and spectrometers to analyze the spectral signatures of concrete structures. This allows for the automated detection of aging, carbonation, and micro-cracks that are invisible to standard RGB cameras, serving as a non-destructive testing method for infrastructure.</p>
-		<br><p align="left"><strong>Key Publications</strong><br>
-<li align="left"> Type-specific accuracy analysis of coverage photography paths for generating fixed-wing UAV-based 3D texture model(2025)</li>
-<li align="left"> 3D Textured Modelling of Both Exterior and Interior of Korean Styled Architectures (2017)</li>
-</p>
+		<div class="pub-list"><strong>Key Publications</strong><ul>
+<li>Type-specific accuracy analysis of coverage photography paths for generating fixed-wing UAV-based 3D texture model (2025)</li>
+<li>3D Textured Modelling of Both Exterior and Interior of Korean Styled Architectures (2017)</li>
+</ul></div>
                 </div>
 
                 <div class="research-item">
                     <span class="research-icon">⛈️</span>
                     <h4>Environmental & Disaster Monitoring</h4>
                     <p>The research team developed a "Smart Pole" measurement system designed for monitoring steep slopes and landslide risks. This IoT-based system integrates GNSS receivers, tilt sensors, and soil moisture sensors to detect real-time ground displacement and transmit warning data. Additionally, we applied the WRF (Weather Research and Forecasting) model to downscale global climate data, enabling precise habitat analysis for endangered species (Long-tailed Goral) vulnerable to climate change and extreme weather events.</p>
-			<br><p align="left"><strong>Key Publications</strong><br>
-<li align="left">Analysis of Landslide Risk Considering Extreme Precipitation Conditions for Gyeonggi-do Gwangju Region (2021)<br> </li>
-<li align="left">Debris Flow Simulation and Analysis of Vulnerability of Facilities Based on Debris Flow Numerical Model (2021)</li>
-<li align="left">Habitat Analysis of Endangered Korean Long-Tailed Goral with Weather Forecasting Model (2019)<br></li>
-</p>
+			<div class="pub-list"><strong>Key Publications</strong><ul>
+<li>Analysis of Landslide Risk Considering Extreme Precipitation Conditions for Gyeonggi-do Gwangju Region (2021)</li>
+<li>Debris Flow Simulation and Analysis of Vulnerability of Facilities Based on Debris Flow Numerical Model (2021)</li>
+<li>Habitat Analysis of Endangered Korean Long-Tailed Goral with Weather Forecasting Model (2019)</li>
+</ul></div>
                 </div>
 
                 <div class="research-item">
                     <span class="research-icon">📉</span>
                     <h4>Uncertainty Modeling</h4>
-                    <p>A significant portion of our research focuses on quantifying errors in global digital elevation models (DEMs). We rigorously verified the vertical accuracy of SRTM (Shuttle Radar Topography Mission) data using ICESat GLAS laser altimetry as ground truth. Our findings highlighted specific limitations and errors when using C-band radar DEMs for hydrologic modeling (e.g., stream network extraction, basin boundary delineation) in low-relief terrains, providing critical correction factors for water resource management.</p>
-			<br><p align="left"><strong>Key Publications</strong><br>
-<li align="left">Analysis of Changes in Land Cover Classification Accuracy According to ROI Settings Based on Landsat Imagery (2025) </li>
-<li align="left">Verification of the Vertical Error in C-Band SRTM DEM Using ICESat and Landsat-7 (2007)</li>
-</p>
+                    <p>A significant portion of our research focuses on quantifying errors in geospatial data and in the accuracy measures reported for them, including global digital elevation models (DEMs) and land cover classification. We rigorously verified the vertical accuracy of SRTM (Shuttle Radar Topography Mission) data using ICESat GLAS laser altimetry as ground truth. Our findings highlighted specific limitations and errors when using C-band radar DEMs for hydrologic modeling (e.g., stream network extraction, basin boundary delineation) in low-relief terrains, providing critical correction factors for water resource management. We also examine how the setting of reference regions of interest (ROIs) changes the reported accuracy of land cover classification.</p>
+			<div class="pub-list"><strong>Key Publications</strong><ul>
+<li>Analysis of Changes in Land Cover Classification Accuracy According to ROI Settings Based on Landsat Imagery (2025)</li>
+<li>Verification of the Vertical Error in C-Band SRTM DEM Using ICESat and Landsat-7 (2007)</li>
+</ul></div>
                 </div>
 
                 <div class="research-item">
                     <span class="research-icon">🧠</span>
                     <h4>Deep Learning-Based Decision (GeoAI)</h4>
                     <p>Moving beyond traditional statistics, our lab integrated Multi-Layer Perceptron (MLP) artificial neural networks with Markov Chain Analysis (MCA) to predict future land cover changes. This GeoAI approach successfully modeled complex urban sprawl patterns in the Seoul metropolitan area, simulating future scenarios (e.g., for the year 2026) based on historical Landsat data training. This demonstrates the application of AI in strategic urban planning and environmental impact assessment.</p>
-		<br><p align="left"><strong>Key Publications</strong><br>
-		<li align="left">Analysis of Changes in Land Cover Classification Accuracy According to ROI Settings Based on Landsat Imagery (2025)</li>
-		<li align="left">Prediction of Urban Land Cover Change Using Multi-Layer Perceptron (MLP) and Markov Chain Analysis (MCA) (2018)</li>
-		</p>
+		<div class="pub-list"><strong>Key Publications</strong><ul>
+		<li>Prediction of Urban Land Cover Change Using Multi-Layer Perceptron (MLP) and Markov Chain Analysis (MCA) (2018)</li>
+</ul></div>
                 </div>
                 
                 <div class="research-item" style="border-top: 4px solid var(--accent-orange);">
@@ -550,6 +560,18 @@ By developing cyber-physical security frameworks, we help ensure geospatial inte
                     <h4>Geointelligence and Cyber-security</h4>
                     <p>Geospatial information is directly tied to digital twins, national defense, and national security. The level of realism in how geospatial information is represented can threaten the security of the nation, society, and individuals, and can put lives and property at risk. Through research on anomaly detection in imagery and improving the reliability of geospatial information, we aim to prevent tampering and forgery and ensure the integrity of geospatial data collected by UAVs and satellites, thereby building a trusted data framework for monitoring critical infrastructure.</p>
                 </div>
+            </div>
+            <div class="ongoing-box">
+                <h3>Ongoing Research</h3>
+                <ul>
+                    <li>Accuracy assessment of global 10 m land cover maps against national land cover maps of Korea</li>
+                    <li>Sensitivity of reported land cover classification accuracy to reference-data (ROI) conventions</li>
+                    <li>Predicting land surface temperature (LST) from frozen geospatial foundation models (GFMs)</li>
+                    <li>Spatially blocked conformal prediction for uncertainty quantification in remote sensing classification</li>
+                    <li>Relationship between coralline barrens and the coastal marine environment of Korea</li>
+                    <li>Trustworthiness of drone imagery: Reality Conformity and Contextual Conformity</li>
+                </ul>
+            </div>
         </div>
     </section>
 
@@ -559,11 +581,11 @@ By developing cyber-physical security frameworks, we help ensure geospatial inte
             
             <div class="bio-profile-wrapper">
                 <div class="bio-img-container">
-                   <img src="https://scholarworks.bwise.kr/kumoh/researcher-image?researcherId=35" alt="Professor Kon Joon Bhang" class="bio-img">
+                   <img src="images/bhang.jpg" alt="Professor Kon Joon Bhang" class="bio-img" onerror="this.onerror=null;this.src=&quot;data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 400'><rect width='300' height='400' fill='%23dde3ea'/><text x='150' y='215' font-size='64' text-anchor='middle' fill='%23003366' font-family='Arial'>KJB</text></svg>&quot;;">
                 </div>
                 <div class="bio-text">
                     <h3 class="bio-name">Kon Joon Bhang, Ph.D.</h3>
-                    <div class="bio-title">Professor, Dept. of Architecture, Civil, and Environmental Engineering, KIT</div>
+                    <div class="bio-title">Professor, Dept. of Architectural, Civil, and Environmental Engineering, KIT</div>
                     <p>
                         Professor Bhang is a leading expert in <strong>Remote Sensing and GIS</strong>. 
                         With a foundation in Civil and Environmental Engineering and advanced degrees from The Ohio State University, 
@@ -572,9 +594,21 @@ By developing cyber-physical security frameworks, we help ensure geospatial inte
                     </p>
                     <ul style="margin-top: 15px; color: #555;">
                         <li>🎓 <strong>Ph.D.</strong> in Environmental Science Graduate Program (ESGP), The Ohio State University (2008)</li>
-                        <li>🎓 <strong>M.S.</strong> in Civil and Environmental Engeering and Geodetic Sciences, The Ohio State University (2003)</li>
+                        <li>🎓 <strong>M.S.</strong> in Civil and Environmental Engineering and Geodetic Sciences, The Ohio State University (2003)</li>
                         <li>🎓 <strong>B.S.</strong> in Civil and Environmental Engineering, Kookmin University (1998)</li>
                     </ul>
+                    <h4 class="bio-sub">Professional Activities</h4>
+                    <ul class="bio-list">
+                        <li>Vice President, Korean Association of Geographic Information Studies (2024 - Present)</li>
+                        <li>Former General Affairs Director, Korean Association of Geographic Information Studies</li>
+                        <li>Lifetime Member, Korean Society of Surveying, Geodesy, Photogrammetry and Cartography</li>
+                        <li>Contributing to the establishment of the AX Convergence Engineering Department, KIT</li>
+                    </ul>
+                    <h4 class="bio-sub">Teaching</h4>
+                    <ul class="bio-list">
+                        <li>Surveying, Geographic Information Systems, Drone Information Systems</li>
+                    </ul>
+                    <p style="margin-top: 15px;">✉️ <a href="mailto:bhang.1@kumoh.ac.kr" style="color: var(--primary-blue); font-weight: 600;">bhang.1@kumoh.ac.kr</a></p>
                 </div>
             </div>
 
@@ -606,10 +640,7 @@ By developing cyber-physical security frameworks, we help ensure geospatial inte
       Developing remote sensing and GIS approaches to track land surface dynamics and emerging hazards.
       Established the groundwork for later work in resilience, disaster monitoring, and decision-support mapping.
     </p>
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Earth_Western_Hemisphere.jpg/640px-Earth_Western_Hemisphere.jpg"
-     class="timeline-img"
-     alt="Earth Observation"
-     onerror="this.src='https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/OSIRIS_Mars_true_color.jpg/640px-OSIRIS_Mars_true_color.jpg';">
+<img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=500&q=60" class="timeline-img" alt="Earth Observation" onerror="this.style.display='none';">
 
   </div>
 </div>
@@ -618,11 +649,11 @@ By developing cyber-physical security frameworks, we help ensure geospatial inte
                     <div class="timeline-content">
                         <span class="timeline-date">2011</span>
                         <h3>Joined Kumoh National Institute of Technology</h3>
-                        <p>Appointed as Professor. Established the Spatial Information Laboratory in Gumi, focusing on industrial environmental monitoring and urban heat island (UHI) effects.</p>
+                        <p>Appointed as Assistant Professor (Mar. 2011), then promoted to Associate Professor (Apr. 2015) and Professor (Apr. 2020). Established the Geospatial Intelligence Laboratory in Gumi, focusing on industrial environmental monitoring and urban heat island (UHI) effects.</p>
                         <img src="https://www.kumoh.ac.kr/_res/ko/img/sub01/img_symbol01.jpg"
       class="timeline-img"
      alt="Kumoh National Institute of Technology Main Gate"
-     onerror="this.src='https://via.placeholder.com/800x450?text=Kumoh+Main+Gate';">
+     onerror="this.style.display='none';">
 
 
                     </div>
@@ -634,12 +665,31 @@ By developing cyber-physical security frameworks, we help ensure geospatial inte
 
 
 
+    <section id="careers" class="section-padding">
+        <div class="container">
+            <h2 class="section-title">Join Us</h2>
+            <div class="recruit-wrapper">
+                <div class="recruit-box highlight">
+                    <span class="badge">Open</span>
+                    <h3 class="job-title">Graduate Students (M.S. / Ph.D. / Integrated M.S.-Ph.D.)</h3>
+                    <span class="job-meta">Geospatial Intelligence Lab, Kumoh National Institute of Technology</span>
+                    <ul class="job-details-list">
+                        <li>Research topics: remote sensing, GIS, GeoAI, drone photogrammetry, and trustworthiness of geospatial data</li>
+                        <li>Undergraduate research interns are also welcome</li>
+                        <li>To apply, send your CV and a short statement of research interests to <a href="mailto:bhang.1@kumoh.ac.kr" style="color: var(--primary-blue); font-weight: 600;">bhang.1@kumoh.ac.kr</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <section id="contact">
         <footer>
             <div class="container">
                 <h3 style="color:white; margin-bottom:1rem;">Geospatial Intelligence Lab</h3>
                 <p>Kumoh National Institute of Technology (KIT)</p>
                 <p>61 Daehak-ro, Gumi-si, Gyeongsangbuk-do, Republic of Korea</p>
+                <p class="contact-mail">Email: <a href="mailto:bhang.1@kumoh.ac.kr">bhang.1@kumoh.ac.kr</a></p>
                 <p style="margin-top: 2rem; font-size: 0.9rem; border-top: 1px solid #333; padding-top: 1rem;">
                     &copy; 2026 Kon Joon Bhang. All Rights Reserved.
                 </p>
